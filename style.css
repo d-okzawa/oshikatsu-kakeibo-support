@@ -1,0 +1,11 @@
+* { box-sizing: border-box; }
+body { margin: 0; background: #f8f0fc; color: #30243c; font: 1rem/1.85 system-ui, sans-serif; }
+main { max-width: 46rem; margin: auto; padding: 2rem 1rem 4rem; }
+nav { display: flex; gap: .6rem; flex-wrap: wrap; margin-bottom: 1rem; }
+nav a { padding: .35rem .9rem; border-radius: 999px; background: white; }
+nav [aria-current] { background: #80478f; color: white; }
+article { padding: clamp(1.25rem, 4vw, 2.6rem); background: white; border-radius: 1.75rem; }
+.icon { border-radius: 15px; }
+h1 { margin: .45rem 0 1.5rem; font-size: clamp(1.6rem, 5vw, 2.2rem); line-height: 1.35; }
+h2 { margin-top: 1.6rem; font-size: 1.15rem; }
+a { color: #713c7f; text-underline-offset: .2em; }
